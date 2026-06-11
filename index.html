@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Andi — Server and Network Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./main.css" />
+    <link rel="website icon" href="./img/linux.jpeg">
+
+    <script src="./main.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+    <script src="http://threejs.org/examples/js/libs/stats.min.js"></script>
+</head>
+
+<body>
+
+    <div id="particles-js">
+
+    </div>
+
+    <!-- NAV -->
+    <nav>
+        <div class="nav-inner">
+            <div class="nav-logo">
+                <span class="status-dot"></span><span>Online</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">about</a></li>
+                <li><a href="#skills">skills</a></li>
+                <li><a href="#experience">experience</a></li>
+                <li><a href="#projects">projects</a></li>
+                <li><a href="#certs">certs</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+            <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#about" class="mnl">about</a>
+            <a href="#skills" class="mnl">skills</a>
+            <a href="#experience" class="mnl">experience</a>
+            <a href="#projects" class="mnl">projects</a>
+            <a href="#certs" class="mnl">certs</a>
+            <a href="#contact" class="mnl">contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- HERO -->
+        <section class="hero" id="about">
+            <!-- <div class="hero-right">
+                <img src="../img/andi.jpg" alt="Andi" class="glitch-img">
+            </div> -->
+            <div class="hero-left">
+                <h1 class="hero-name">Andi</h1>
+                <div class="hero-role">
+                    Datacenter & Network Engineer | Linux | Storage | Monitoring
+                </div>
+                <p class="hero-desc">
+                    Datacenter and Network Engineer with hands-on experience in server infrastructure,
+                    network operations, and storage systems. Skilled in maintaining system uptime,
+                    troubleshooting hardware and network issues, and implementing monitoring solutions.
+                    Continuously improving expertise in high-availability architecture and infrastructure automation.
+                </p>
+                <div class="hero-tags">
+                    <span class="tag active">Datacenter Ops</span>
+                    <span class="tag active">Routing &amp; Switching</span>
+                    <span class="tag active">Storage Systems</span>
+                    <span class="tag">Linux / Windows</span>
+                    <span class="tag">Network Monitoring</span>
+                </div>
+                <div class="hero-btns">
+                    <a class="btn btn-primary" href="#contact">./contact_me</a>
+                    <a class="btn btn-outline" href="#projects">ls -la projects/</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="reveal">
+                <h2 class="section-title">Core Competencies</h2>
+                <p class="section-intro">
+                    Datacenter Operations · Network Engineering · Storage Systems · System Monitoring · Troubleshooting
+                    · High Availability · Infrastructure Maintenance
+                </p>
+            </div>
+        </section>
+
+        <!-- STATS -->
+        <div class="stats-bar reveal">
+            <div class="stat">
+                <div class="stat-num">~1 Year</div>
+                <div class="stat-label">PROFESSIONAL EXPERIENCE</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">LKS</div>
+                <div class="stat-label">NATIONAL FINALIST</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">17+</div>
+                <div class="stat-label">SERVERS MAINTAINED</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">6+</div>
+                <div class="stat-label">SWITCHES HANDLED</div>
+            </div>
+        </div>
+
+        <!-- SKILLS -->
+        <section id="skills">
+            <div class="reveal">
+                <h2 class="section-title">Skills</h2>
+                <p class="section-intro">
+                    Core technical capabilities in infrastructure, networking, storage systems,
+                    and monitoring tools.
+                </p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-group reveal reveal-delay-1">
+                    <div class="skill-group-title">Infrastructure</div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            Server Maintenance (iDRAC / BIOS / RAM / FAN)
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Linux Administration (Ubuntu, Debian, RedHat, Fedora)</div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            Windows Server Administration
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Data Center Operations (UPS, HVAC, Rack, Cabling)</div>
+                    </div>
+                </div>
+                <div class="skill-group reveal reveal-delay-2">
+                    <div class="skill-group-title">Networking</div>
+                    <div class="skill-item">
+                        <div class="skill-name">Routing & Switching (Cisco, TP-Link, Ruijie, Fortigate)</div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">LAN/WAN Configuration</div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">TCP/IP, VLAN, Subnetting</div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Fiber Optic Installation & Troubleshooting</div>
+                    </div>
+                </div>
+                <div class="skill-group reveal reveal-delay-3">
+                    <div class="skill-group-title">Storage &amp; Monitoring</div>
+                    <div class="skill-item">
+                        <div class="skill-name">Ceph Cluster (Distributed Storage)</div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">TrueNAS (ZFS, SMB, NFS)</div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Monitoring: Zabbix, Grafana, NiTO, CheckMK</div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Backup & Recovery (Duplicati)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience">
+            <div class="reveal">
+                <h2 class="section-title">Experience</h2>
+                <p class="section-intro">
+                    1 year of professional experience in datacenter and network
+                    operations.
+                </p>
+            </div>
+            <div class="exp-item reveal">
+                <div>
+                    <div class="exp-year">2025 — present</div>
+                    <div class="exp-company">PT Pundi Mas Berjaya</div>
+                </div>
+                <div>
+                    <div class="exp-title">Server &amp; Network Engineer</div>
+                    <p class="exp-desc">
+                        Managed day-to-day datacenter operations including server maintenance,
+                        hardware replacement, and network troubleshooting. Improved system reliability
+                        by implementing monitoring and alerting solutions using Zabbix and Grafana.
+
+                        Supported deployment of storage systems (Ceph, TrueNAS) and contributed to
+                        infrastructure stability by ensuring proper configuration, backup, and recovery processes.
+                    </p>
+                    <div class="exp-techs">
+                        <span class="exp-tech">Ceph</span><span class="exp-tech">TrueNAS</span><span
+                            class="exp-tech">iDRAC</span><span class="exp-tech">Fortigate</span><span
+                            class="exp-tech">Zabbix</span><span class="exp-tech">Grafana</span>
+                        <span class="exp-tech">Cisco</span><span class="exp-tech">HVAC</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <div class="reveal">
+                <h2 class="section-title">Projects</h2>
+                <p class="section-intro">
+                    Selected projects demonstrating hands-on experience in infrastructure
+                    deployment, system reliability, and operational efficiency.
+                </p>
+            </div>
+
+            <div class="projects-grid pg-2" style="margin-bottom: 12px">
+                <div class="project-card reveal reveal-delay-1">
+                    <div class="project-header">
+                        <span class="project-badge badge-storage">storage</span>
+                        <span class="project-status">completed</span>
+                    </div>
+                    <div class="project-name">Ceph Cluster Development</div>
+                    <p class="project-desc">
+                        Designed and deployed a Ceph distributed storage cluster to improve data availability
+                        and redundancy. Configured OSD replication and optimized cluster performance across multiple
+                        nodes,
+                        reducing risk of data loss and improving system reliability.
+                    </p>
+                    <div class="project-outcome">
+                        <span class="outcome-label">outcome</span>High-availability,
+                        fault-tolerant storage with no single point of failure.
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">Ceph</span><span class="project-tag">CRUSH Map</span><span
+                            class="project-tag">OSD</span><span class="project-tag">Linux</span>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-delay-2">
+                    <div class="project-header">
+                        <span class="project-badge badge-dr">storage / DR</span>
+                        <span class="project-status">completed</span>
+                    </div>
+                    <div class="project-name">TrueNAS — Modern Storage &amp; DRC</div>
+                    <p class="project-desc">
+                        Deployed TrueNAS as a centralized storage and backup solution, integrated
+                        with automated backup tools to support data recovery and improve data management.
+                    </p>
+                    <div class="project-outcome">
+                        <span class="outcome-label">outcome</span>Reliable DRC pipeline
+                        with structured asset management and defined recovery targets.
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">TrueNAS</span><span class="project-tag">Duplicati</span><span
+                            class="project-tag">ZFS</span><span class="project-tag">SMB/NFS</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-grid pg-3" style="margin-bottom: 12px">
+                <div class="project-card reveal reveal-delay-1">
+                    <div class="project-header">
+                        <span class="project-badge badge-infra">network</span>
+                        <span class="project-status">ongoing</span>
+                    </div>
+                    <div class="project-name">Routing &amp; Switching Operations</div>
+                    <p class="project-desc">
+                        Configured and maintained network devices including routers,
+                        switches, and Fortigate hardware. Handled LAN cabling, fiber optic
+                        deployment, and device installation.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">Routing</span><span class="project-tag">Switching</span><span
+                            class="project-tag">Fortigate</span><span class="project-tag">Fiber Optic</span><span
+                            class="project-tag">Cisco</span>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-delay-2">
+                    <div class="project-header">
+                        <span class="project-badge badge-tools">remote mgmt</span>
+                        <span class="project-status">R&amp;D</span>
+                    </div>
+                    <div class="project-name">
+                        RustDesk — Remote Support &amp; Ticketing
+                    </div>
+                    <p class="project-desc">
+                        Researched and deployed self-hosted RustDesk as an internal remote
+                        desktop and ticketing platform, eliminating third-party tool
+                        dependencies.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">RustDesk</span><span class="project-tag">Self-Hosted</span><span
+                            class="project-tag">Ticketing</span>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-delay-3">
+                    <div class="project-header">
+                        <span class="project-badge badge-automation">automation</span>
+                        <span class="project-status">R&amp;D</span>
+                    </div>
+                    <div class="project-name">Auto Calling Staff Notification</div>
+                    <p class="project-desc">
+                        Developed a real-time voice call alert system to automatically
+                        notify on-call staff during critical infrastructure events,
+                        reducing MTTR.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">VoIP/SIP</span><span class="project-tag">Automation</span><span
+                            class="project-tag">On-Call</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-grid pg-2">
+                <div class="project-card reveal reveal-delay-1">
+                    <div class="project-header">
+                        <span class="project-badge badge-monitoring">monitoring</span>
+                        <span class="project-status">ongoing</span>
+                    </div>
+                    <div class="project-name">Infrastructure Monitoring Stack</div>
+                    <p class="project-desc">
+                        Implemented a monitoring stack using Zabbix and Grafana to provide real-time
+                        visibility of infrastructure performance and alerting for critical events.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">Zabbix</span><span class="project-tag">Grafana</span><span
+                            class="project-tag">NiTo</span><span class="project-tag">Discord</span>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-delay-2">
+                    <div class="project-header">
+                        <span class="project-badge badge-security">security &amp; maintenance</span>
+                        <span class="project-status">completed</span>
+                    </div>
+                    <div class="project-name">
+                        Major Update &amp; Security Hardening
+                    </div>
+                    <p class="project-desc">
+                        Executed coordinated patch cycles across 10+ servers and 3+
+                        switches — OS updates, firmware upgrades, CVE mitigation, and
+                        baseline enforcement with zero unplanned downtime.
+                    </p>
+                    <div class="project-outcome">
+                        <span class="outcome-label">outcome</span>Full fleet patched, CVEs
+                        resolved, change records documented for compliance.
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">Patch Mgmt</span><span class="project-tag">CVE Fix</span><span
+                            class="project-tag">Firmware</span><span class="project-tag">Hardening</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="reveal">
+                <h2 class="section-title">Key Achievements</h2>
+                <ul style="font-size:12px; color:#aaa; line-height:1.8;">
+                    <li>Maintained infrastructure uptime with proactive monitoring and maintenance</li>
+                    <li>Deployed distributed storage system with no single point of failure</li>
+                    <li>Reduced incident response time using automated alerting system</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CERTS -->
+        <section id="certs">
+            <div class="reveal">
+                <h2 class="section-title">Certification and Awards</h2>
+                <p class="section-intro">
+                    Recognized achievement in national-level IT competition.
+                </p>
+            </div>
+            <div class="cert-card reveal">
+                <div class="cert-badge">national finalist · 2024</div>
+                <div class="cert-name">
+                    LKS IT Cloud Computing — Finalis Nasional &amp; Medallion of
+                    Excellence
+                </div>
+                <div class="cert-issuer">
+                    Lomba Kompetensi Siswa · Balai Pengembangan Talenta Indonesia · 2024
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <div class="reveal">
+                <h2 class="section-title">Contact</h2>
+                <p class="section-intro">
+                    Open for opportunities in datacenter, network engineering, and IT
+                    infrastructure.
+                </p>
+            </div>
+            <div class="contact-block reveal">
+                <div>
+                    <p class="contact-intro">
+                        Open to opportunities in datacenter operations, network engineering, and IT infrastructure.
+                        Available for full-time roles, contract projects, and technical collaboration.
+                    </p>
+                </div>
+                <div class="contact-links">
+                    <a class="contact-link" href="mailto:andiihp69@gmail.com"><svg xmlns="http://www.w3.org/2000/svg"
+                            width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff0000" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>andiihp69@gmail.com</a>
+                    <a class="contact-link" href="https://www.linkedin.com/in/andi-2136082a4" target="_blank"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="#00a7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect width="4" height="12" x="2" y="9"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                        linkedin.com/in/andi-2136082a4</a>
+                    <a class="contact-link" href="https://github.com/kageyamayuuto" target="_blank"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                            </path>
+                            <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                        </svg>github.com/kageyamayuuto</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-text">
+                <span>Andi</span> · Datacenter &amp;
+                Network Engineer · Batam, ID
+            </div>
+        </div>
+    </footer>
+    <script>
+        if (!sessionStorage.getItem("visited")) {
+            window.location.href = "intro.html";
+        }
+    </script>
+
+</body>
+
+</html>

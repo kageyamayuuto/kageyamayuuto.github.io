@@ -1,0 +1,243 @@
+:root {
+    --bg: #0a0a0a;
+    --bg2: #111;
+    --bg3: #181818;
+    --border: #2a2a2a;
+    --border2: #3a3a3a;
+    --text: #c8c8c8;
+    --text2: #888;
+    --text3: #555;
+    --white: #f0f0f0;
+    --green: #7fff7f;
+    --green2: #4dbb4d;
+    --green3: #1a5c1a;
+    --amber: #ffd07a;
+
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "JetBrains Mono", monospace;
+    /* font-family: Arial, Helvetica, sans-serif; */
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-x: hidden;
+    /* font-weight: bolder; */
+}
+
+
+/* ─── INTRO SCREEN ─── */
+#intro {
+    position: fixed;
+    inset: 0;
+    background: var(--bg);
+    z-index: 9998;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0;
+    /* transition: opacity 0.6s ease, visibility 0.6s ease; */
+    transition: all 1s ease;
+}
+
+#intro.hide {
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.10);
+    filter: blur(6px);
+}
+
+.intro-terminal {
+    width: min(520px, 90vw);
+    background: var(--bg2);
+    border: 1px solid var(--border);
+}
+
+.intro-bar {
+    background: var(--bg3);
+    border-bottom: 1px solid var(--border);
+    padding: 8px 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.i-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #444;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.intro-bar-title {
+    color: var(--text3);
+    font-size: 11px;
+    margin-left: 8px;
+    letter-spacing: 0.06em;
+}
+
+.intro-body {
+    padding: 20px 22px;
+    font-size: 12px;
+    line-height: 1.8;
+
+    height: 300px;            /* 🔥 FIXED HEIGHT */
+    overflow-y: auto;         /* 🔥 SCROLL AKTIF */
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;    /* firefox */
+}
+
+.i-prompt {
+    color: var(--green2);
+}
+
+.i-cmd {
+    color: var(--white);
+}
+
+.i-out {
+    color: var(--text2);
+    margin: 0;
+    font-family: "JetBrains Mono", monospace;
+    white-space: pre-wrap;
+}
+
+.i-key {
+    color: var(--amber);
+}
+
+.i-val {
+    color: var(--green);
+}
+
+.i-dim {
+    color: var(--text3);
+}
+
+.i-line {
+    display: block;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.i-line.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.i-input {
+    outline: none;
+    display: inline-block;
+    min-width: 10px;
+    color: var(--white);
+    caret-color: var(--green); /* cursor asli */
+}
+
+
+.intro-enter {
+    margin-top: 20px;
+    padding: 9px 22px;
+    background: transparent;
+    border: 1px solid var(--green3);
+    color: var(--green);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    transition: all 0.2s;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.4s ease, transform 0.4s ease, background 0.2s,
+        border-color 0.2s;
+    box-shadow: 0 0 10px rgba(0,255,120,0.2);
+}
+
+.intro-enter.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.intro-enter:hover {
+    background: rgba(127, 255, 127, 0.08);
+    border-color: var(--green);
+    box-shadow: 0 0 20px rgba(0,255,120,0.5);
+}
+
+
+/* terminal glow */
+.intro-terminal {
+    box-shadow:
+        0 0 20px rgba(0,255,120,0.15),
+        0 0 40px rgba(0,255,120,0.08);
+}
+
+
+.less-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.less-box {
+    width: 80%;
+    height: 70%;
+    background: #000;
+    color: #0f0;
+    padding: 20px;
+    overflow-y: auto;
+    border: 1px solid #0f0;
+    font-family: monospace;
+}
+
+.less-footer {
+    margin-top: 10px;
+    color: #888;
+}
+
+.intro-body::-webkit-scrollbar {
+    width: 6px;
+}
+
+.intro-body::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.intro-body::-webkit-scrollbar-thumb {
+    background: rgba(0,255,120,0.4);
+    border-radius: 10px;
+}
+
+.intro-body::-webkit-scrollbar-thumb:hover {
+    background: rgba(0,255,120,0.7);
+}
